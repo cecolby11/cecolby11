@@ -1,7 +1,8 @@
 ### Hi there 👋
 - 👩🏼‍💻 Developing applications on AWS, for the Cloud Services and Integrations team at Northwestern University. 
-  - 🌱 Currently learning Laravel on the fly! Working on a workflow system for running opportunities such as undergraduate research grants.
-- 💬 Ask me about Terraform!
+  - 🌱 Often working on a workflow system for running opportunities such as undergraduate research grants.
+  - 👷🏼‍♀️ Building Software, directing Robots responsibly
+  - 💬 Ask me about OpenTofu!
 
 <!--
 **cecolby11/cecolby11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
